@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Feliz Dia dos Pais ❤️</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #111827, #374151);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .tela-inicial {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .tela-inicial h1 {
+      font-size: 36px;
+    }
+
+    .coracao {
+      font-size: 70px;
+      animation: pulsar 1.5s infinite;
+    }
+
+    button {
+      padding: 16px 30px;
+      border: none;
+      border-radius: 30px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      background: white;
+      color: #111827;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+    }
+
+    .texto {
+      display: none;
+      width: 90%;
+      max-width: 650px;
+      padding: 35px 28px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 25px;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.45);
+      backdrop-filter: blur(10px);
+      animation: aparecer 0.8s ease;
+    }
+
+    .texto h1 {
+      font-size: 40px;
+      margin-bottom: 25px;
+    }
+
+    .texto p {
+      font-size: 19px;
+      line-height: 1.8;
+      text-align: left;
+    }
+
+    .final {
+      text-align: center !important;
+      font-size: 22px !important;
+      font-weight: bold;
+      margin-top: 30px;
+    }
+
+    @keyframes pulsar {
+      50% {
+        transform: scale(1.15);
+      }
+    }
+
+    @keyframes aparecer {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- TELA INICIAL -->
+
+  <div class="tela-inicial" id="inicio">
+
+    <div class="coracao">❤️</div>
+
+    <h1>Tenho uma mensagem para você...</h1>
+
+    <button onclick="abrirMensagem()">
+      Abrir mensagem 💙
+    </button>
+
+  </div>
+
+
+  <!-- TEXTO -->
+
+  <div class="texto" id="texto">
+
+    <div class="coracao">❤️</div>
+
+    <h1>Feliz Dia dos Pais!</h1>
+
+    <p>
+      Hoje é um dia muito especial, e eu não poderia deixar passar
+      sem dizer o quanto você é importante para mim. Quero agradecer
+      por tudo que você faz, por cada conselho, cada ensinamento,
+      cada momento juntos e por estar presente na minha vida.
+    </p>
+
+    <p>
+      Sei que nem sempre consigo demonstrar tudo o que sinto,
+      mas quero que você saiba que eu reconheço todo o seu esforço
+      e tudo o que você faz por mim. Cada pequena coisa tem um
+      significado enorme e faz parte das lembranças que vou levar
+      comigo para sempre.
+    </p>
+
+    <p>
+      Obrigado por me ensinar, por me ajudar quando preciso,
+      por acreditar em mim e por tentar sempre me mostrar o
+      melhor caminho.
+    </p>
+
+    <p>
+      Espero que este Dia dos Pais seja muito especial e que
+      nunca faltem motivos para sorrir, momentos felizes e
+      muita saúde para continuarmos criando novas lembranças juntos.
+    </p>
+
+    <p>
+      Eu posso não falar isso todos os dias, mas quero que saiba:
+      eu te amo muito e tenho muito orgulho de você. ❤️
+    </p>
+
+    <p class="final">
+      Feliz Dia dos Pais! 💙<br>
+      Obrigado por ser meu pai.
+    </p>
+
+  </div>
+
+
+  <script>
+
+    function abrirMensagem() {
+
+      document.getElementById("inicio").style.display = "none";
+
+      document.getElementById("texto").style.display = "block";
+
+    }
+
+  </script>
+
+</body>
+</html>
